@@ -8,6 +8,7 @@ on:
 
 jobs:
   publish-to-npm:
+    if: github.repository == 'Domush/antigravity-plugin-context-mode'
     runs-on: ubuntu-latest
     permissions:
       contents: write

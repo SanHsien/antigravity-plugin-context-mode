@@ -1,3 +1,14 @@
+<!-- sanhsien-fork-guardrails -->
+## Fork Guardrails (`SanHsien/antigravity-plugin-context-mode`)
+
+- Target repo ONLY: `SanHsien/antigravity-plugin-context-mode` (never push or open PRs to `Domush/antigravity-plugin-context-mode`).
+- Do **not** install this plugin into any global Antigravity plugin directory automatically.
+- Keep upstream `CHANGELOG.md` unmodified; register every modified upstream-owned file in `docs/DIVERGENCE.md`.
+- Keep `tools/check_upstream_updates.py` byte-for-byte identical to `repo-fleet-ops`.
+- Run `pwsh -NoProfile -File tools/dev_check.ps1` and `python -m ruff check tools/check_links.py tools/check_divergence.py tests_fork` before committing.
+
+---
+
 # Repository Agent Guidelines
 
 ## Rules Overview

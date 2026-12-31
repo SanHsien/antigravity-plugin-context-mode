@@ -1,0 +1,11 @@
+---
+description: Guardrail preventing accidental upstream PRs or pushes
+alwaysApply: true
+---
+
+# Repository Push / PR Boundary
+
+- Target repository ONLY: `SanHsien/antigravity-plugin-context-mode`
+- Never open PRs against upstream repositories or push to `upstream`.
+- Always confirm `git remote get-url origin` points to `SanHsien/antigravity-plugin-context-mode` before pushing.
+- Always pass explicit `--repo SanHsien/antigravity-plugin-context-mode` when creating PRs via `gh`.

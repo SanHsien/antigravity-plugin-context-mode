@@ -1,0 +1,15 @@
+version: 2
+updates:
+  # fleet-waiver: freshness -- package.json 無第三方 npm 依賴（僅使用 Node 內建模組與 node --test）
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "07:00"
+      timezone: "Asia/Taipei"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "github-actions"]
+    groups:
+      github-actions:
+        patterns: ["*"]

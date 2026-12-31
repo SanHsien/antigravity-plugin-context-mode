@@ -1,0 +1,9 @@
+{
+  "repo": "https://github.com/Domush/antigravity-plugin-context-mode.git",
+  "branch": "main",
+  "reviewed_through": "641cc2fcc196f68b916c93d62a13ded7b42dacdc",
+  "reviewed_date": "2026-12-31",
+  "reviewed_pr_through": 6,
+  "reviewed_issue_through": 7,
+  "decision_log": "docs/DECISIONS.md"
+}
