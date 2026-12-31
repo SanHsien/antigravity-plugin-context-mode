@@ -11,3 +11,7 @@ dist/
 coverage/
 test-results.xml
 .tmp/
+__pycache__/
+*.py[cod]
+upstream-review-report.md
+dependency-freshness-report.md
