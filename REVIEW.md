@@ -60,4 +60,4 @@
 ## 6. 殘留風險與限制
 
 - 本插件啟用後會以 3 支自動 Hook 攔截讀檔與指令，並將內容寫入未加密的本機 SQLite（`~/.context-mode/context.db`）；敏感檔案專案不建議直接安裝。
-- `fetchUrlText()` 的 `isBlockedHost()` 採字面 host/IP 檢查，若未來要在不可信網路環境啟用，應再補 DNS 解析後 IP 檢查。
+- `fetchUrlText()` 的 `isBlockedHost()` 原本只比對字面：會誤擋 `fda.gov`、`fcc.gov` 等網站，也放行 `[::ffff:127.0.0.1]`、`[fe90::1]` 與指向內網的網域。2026-12-31 改用位址區段比對，並在網域解析後再查一次（提交 `fix: stop blocking public sites and close local-address bypasses`）。
